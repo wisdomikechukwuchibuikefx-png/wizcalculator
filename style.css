@@ -4,15 +4,34 @@
 
 body {
   margin: 0;
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: #121212;
+  gap: 20px;
+  overflow: hidden;
+}
+
+h1 {
+  color: #fff;
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .calculator {
-  width: 320px;
+  width: min(100%, 360px);
   background: #000;
   border-radius: 28px;
   box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
@@ -77,5 +96,63 @@ body {
   .calculator {
     width: min(100%, 340px);
     margin: 16px;
+  }
+}
+
+@media (max-height: 600px) {
+  body {
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+
+  .display {
+    padding: 24px 20px;
+    font-size: 2rem;
+  }
+
+  .buttons {
+    padding: 18px;
+    gap: 10px;
+  }
+
+  .button {
+    padding: 18px 0;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-height: 450px) {
+  body {
+    gap: 0;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  footer {
+    font-size: 0.8rem;
+  }
+
+  .display {
+    padding: 16px 16px;
+    font-size: 1.6rem;
+  }
+
+  .buttons {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .button {
+    padding: 12px 0;
+    font-size: 1rem;
   }
 }
